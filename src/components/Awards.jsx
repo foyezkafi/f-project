@@ -17,8 +17,8 @@ const Awards = () => {
         <span className="">I love my projects and every work is my pride</span>
         <h1 className="text-[76px] ml-43.75 leading-20">PROFILE</h1>
         <p className="mt-24 text-left w-95">
-          Hello, my name is Pavel Suslov and i am UX/UI designer and front-end
-          developer, im working via developer 9 years and i know all about
+          Hello, my name is foyez kafi and i am UX/UI designer and front-end
+          developer, im working via developer 6 years and i know all about
           design
         </p>
         <CommonButton content={"View Behance"} className={"mr-10"} />
