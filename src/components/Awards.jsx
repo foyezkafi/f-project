@@ -19,7 +19,7 @@ const Awards = () => {
         <p className="mt-24 text-left w-95">
           Hello, my name is foyez kafi and i am UX/UI designer and front-end
           developer, im working via developer 6 years and i know all about
-          design
+        desgine 
         </p>
         <CommonButton content={"View Behance"} className={"mr-10"} />
       </div>
